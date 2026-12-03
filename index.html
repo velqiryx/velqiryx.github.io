@@ -1,125 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
-        rel="stylesheet">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>velqiryx — Frontend Developer</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="bg-grid"></div>
-    <div class="cursor-glow" id="cursor-glow"></div>
-
-    <div class="side-badge badge-left-1">&lt;/&gt; clean code</div>
-    <div class="side-badge badge-left-2">⚡ 240 FPS UI</div>
-    <div class="side-badge badge-right-1">🎸 Prague, CZ</div>
-    <div class="side-badge badge-right-2">✦ Dark Mode</div>
-
-    <div class="container">
-        <header class="navbar">
-            <div class="logo">velqiryx<span>.</span></div>
-            <div class="nav-right">
-                <div class="status">Prague, CZ • <span id="clock">00:00:00</span></div>
-                <button id="theme-btn" class="theme-btn">🎨 Theme</button>
-            </div>
-        </header>
-        <main class="bento-grid">
-            <div class="card hero-card">
-                <div class="hero-content">
-                    <img src="avatar.jpg" alt="velqiryx" class="avatar">
-                    <div>
-                        <h1>velqiryx — <span>Frontend & UI Developer</span></h1>
-                        <p>Building fast, responsive websites with dark aesthetics, clean grids, and smooth animations.
-                            Turning
-                            ideas and designs into clean code.</p>
-                    </div>
+    <div class="layout">
+        <!-- Левая колонка: профиль, статус, время и контакты -->
+        <aside class="sidebar">
+            <div class="profile-top">
+                <img src="avatar.jpg" alt="velqiryx" class="avatar">
+                <div>
+                    <div class="handle">velqiryx</div>
+                    <div class="role">Frontend & UI</div>
                 </div>
             </div>
-            <div class="card">
-                <h3>Location & Vibe</h3>
-                <p>Based in Prague, Czechia. Focused on dark-mode web interfaces, clean code, and electric guitar.
-                </p>
-                <ul>
-                    <li>🟢 Open to freelance</li>
-                    <li>⚡ UTC+1 (CET)</li>
-                    <li>🎸 Music & Code</li>
-                </ul>
+
+            <div class="meta-block">
+                <div class="meta-row">
+                    <span>LOCATION</span>
+                    <strong>Prague, CZ</strong>
+                </div>
+                <div class="meta-row">
+                    <span>LOCAL TIME</span>
+                    <strong id="prague-time">--:--:--</strong>
+                </div>
+                <div class="meta-row">
+                    <span>AVAILABILITY</span>
+                    <strong class="status-open">Open for work</strong>
+                </div>
             </div>
-            <div class="card">
-                <h3>Tech Stack</h3>
-                <p>Core tools and technologies I use to craft clean web interfaces.</p>
-                <ul>
-                    <li>HTML5</li>
-                    <li>CSS3</li>
-                    <li>JavaScript</li>
-                    <li>Git</li>
-                    <li>Figma</li>
-                    <li>VS Code</li>
-                </ul>
+
+            <div class="stack-block">
+                <span class="block-label">CORE STACK</span>
+                <p>HTML5, CSS3 (Grid / Flexbox), Vanilla JavaScript, Responsive Layout, GitHub Pages.</p>
             </div>
+
+            <div class="contact-block">
+                <a href="https://t.me" target="_blank" class="btn-primary">Message on Telegram ↗</a>
+                <button id="copy-tg" class="btn-secondary">Copy handle (@velqiryx)</button>
+            </div>
+        </aside>
+
+        <!-- Правая колонка: описание и список работ -->
+        <main class="content">
+            <section class="intro">
+                <span class="index-tag">[ 00 / OVERVIEW ]</span>
+                <h1>I build fast, custom websites and interactive frontends from scratch.</h1>
+                <p>Focused on clean layout structure, mobile adaptability, and lightweight JavaScript interactions without bloated templates. Turnaround time for single-page sites is typically 24 hours.</p>
+            </section>
+
+            <section class="works">
+                <div class="works-header">
+                    <span class="index-tag">[ 01 / SELECTED WORK ]</span>
+                    <span class="count">03 PROJECTS</span>
+                </div>
+
+                <div class="project-list">
+                    <a href="https://github.io" target="_blank" class="project-row">
+                        <div class="row-num">01</div>
+                        <div class="row-main">
+                            <h3>APEX Barbershop</h3>
+                            <p>Service booking landing page for a Prague studio with dynamic time-slot selection and direct Telegram checkout.</p>
+                        </div>
+                        <div class="row-tags">
+                            <span>HTML / CSS</span>
+                            <span>JS Booking</span>
+                        </div>
+                        <div class="row-arrow">↗</div>
+                    </a>
+
+                    <a href="https://github.io" target="_blank" class="project-row">
+                        <div class="row-num">02</div>
+                        <div class="row-main">
+                            <h3>CryptoVault UI</h3>
+                            <p>Non-custodial USDT balance dashboard with savings progress tracker, transaction log, and network fee calculator.</p>
+                        </div>
+                        <div class="row-tags">
+                            <span>Dashboard</span>
+                            <span>JS Calc</span>
+                        </div>
+                        <div class="row-arrow">↗</div>
+                    </a>
+
+                    <a href="https://github.io" target="_blank" class="project-row">
+                        <div class="row-num">03</div>
+                        <div class="row-main">
+                            <h3>RockGear Audio</h3>
+                            <p>E-commerce storefront for guitars and studio gear featuring a custom rig configurator, Web Audio chord synth, and slide-out cart.</p>
+                        </div>
+                        <div class="row-tags">
+                            <span>E-Commerce</span>
+                            <span>Web Audio API</span>
+                        </div>
+                        <div class="row-arrow">↗</div>
+                    </a>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <span>© 2026 velqiryx</span>
+                <button id="theme-switch" class="theme-btn">Switch to Paper Mode</button>
+            </footer>
         </main>
-        <h2 class="section-title">Selected Projects</h2>
-        <div class="projects-grid">
-            <a href="https://velqiryx.github.io/apex-barber/" target="_blank"
-                style="text-decoration: none; color: inherit;">
-                <div class="card project-card">
-                    <div class="project-header">
-                        <h3>APEX Barbershop</h3>
-                        <span class="status-pill">Live Demo ↗</span>
-                    </div>
-                    <p>Dark-mode booking landing page for a private barbershop in Prague with interactive service
-                        selector.</p>
-                    <ul>
-                        <li>HTML5</li>
-                        <li>CSS3</li>
-                        <li>JS Booking</li>
-                    </ul>
-                </div>
-            </a>
-            <a href="https://velqiryx.github.io/CryptoVault-UI/" target="_blank" style="text-decoration: none; color: inherit;">
-                <div class="card project-card">
-                    <div class="project-header">
-                        <h3>CryptoVault UI</h3>
-                        <span class="status-pill">Live Demo ↗</span>
-                    </div>
-                    <p>Dark-mode dashboard for tracking USDT savings and financial goals.</p>
-                    <ul>
-                        <li>Grid</li>
-                        <li>Glassmorphism</li>
-                        <li>JS Calc</li>
-                    </ul>
-                </div>
-            </a>
-           <a href="https://velqiryx.github.io/RockGearStore/" target="_blank" style="text-decoration: none; color: inherit;">
-    <div class="card project-card">
-        <div class="project-header">
-            <h3>RockGear Audio</h3>
-            <span class="status-pill">Live Demo ↗</span>
-        </div>
-        <p>Dark-blue glass e-commerce store for electric guitars with interactive rig builder & Web Audio synth.</p>
-        <ul>
-            <li>Rig Builder</li>
-            <li>Web Audio</li>
-            <li>JS Cart</li>
-        </ul>
     </div>
-</a>
-        </div>
-        <div class="cta-group">
-            <a href="https://t.me/velqiryx" target="_blank" class="cta-btn">Message on Telegram →</a>
-            <button id="copy-btn" class="secondary-btn">Copy @velqiryx</button>
-        </div>
-    </div>
+
     <script src="script.js"></script>
 </body>
-
 </html>
